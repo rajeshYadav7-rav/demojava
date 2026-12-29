@@ -8,10 +8,14 @@ public class Main {
 	public void studentInfo() {
 		Student s = new Student();
 		
-		System.out.println("Rhe name is s.name");
-		System.out.println("Rhe name is s.age");
-		System.out.println("Rhe name is s.module");
+		System.out.println("Rhe name is:" +s.name);
+		System.out.println("Rhe name is "+s.age);
+		System.out.println("Rhe name is "+s.module);
 		
+	}
+	public int getage() {
+		Student s=new Student();
+		return s.age;
 	}
 
 }
